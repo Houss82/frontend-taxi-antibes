@@ -370,7 +370,7 @@ Pour découvrir le **patrimoine historique d'Antibes**, notre **[service de taxi
 - Confort et efficacité
 
 <div class="highlight-box">
-  <strong>🚕 Découverte historique :</strong> Pour découvrir le patrimoine historique d'Antibes (remparts, Fort Carré, musées, cathédrale), notre <strong>service de taxi Antibes</strong> vous permet d'optimiser votre visite en vous déposant directement devant chaque monument. Idéal pour découvrir l'histoire d'Antibes sans vous soucier du stationnement. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong> ou consultez notre <a href="/blog/taxi-antibes-numero-officiel">guide sur le numéro de taxi à Antibes</a>.
+  <strong>🚕 Découverte historique :</strong> Pour découvrir le patrimoine historique d'Antibes (remparts, Fort Carré, musées, cathédrale), notre <strong>service de taxi Antibes</strong> vous permet d'optimiser votre visite en vous déposant directement devant chaque monument. Idéal pour découvrir l'histoire d'Antibes sans vous soucier du stationnement. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong>.
 </div>
 
 ---
@@ -450,7 +450,7 @@ Pour découvrir le **patrimoine historique d'Antibes**, notre **[service de taxi
 
 ## 🔗 Liens internes utiles
 
-👉 **[Réserver un taxi pour découvrir le patrimoine](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi pour découvrir le patrimoine](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 👉 **[Fort Carré Antibes](/blog/draft/voyage-tourisme/fort-carre-antibes-guide-2026)** : Guide complet du Fort Carré
 
@@ -556,7 +556,7 @@ L'**histoire d'Antibes** est **riche et passionnante**, remontant à plus de 250
 
 **Découvrez ce patrimoine historique exceptionnel** en visitant les remparts, le Fort Carré, les musées, et en vous promenant dans le Vieux Antibes. Cette richesse historique fait d'Antibes une destination culturelle de premier plan sur la Côte d'Azur, où histoire et modernité se côtoient harmonieusement.
 
-👉 **[Réservez un taxi pour découvrir le patrimoine historique](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réservez un taxi pour découvrir le patrimoine historique](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 ---
 

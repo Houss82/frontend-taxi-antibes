@@ -479,7 +479,7 @@ Notre connaissance de l'itinéraire, nos véhicules Mercedes confortables et not
 
 👉 <a href="/reservation">Réservez dès maintenant votre transfert vers Grasse</a>
 
-👉 <a href="/contact">Contactez-nous pour toute question</a> – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 <a href="/contact">Contactez-nous pour toute question</a> – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 ---
 

@@ -273,7 +273,7 @@ Pour les **transports scolaires vers les écoles d'Antibes**, notre **[service d
 - Flexibilité selon horaires scolaires
 
 <div class="highlight-box">
-  <strong>🚕 Transports scolaires :</strong> Notre <strong>service de taxi Antibes</strong> peut assurer les trajets réguliers vers les écoles pour vos enfants. Véhicules adaptés, chauffeurs professionnels, et ponctualité garantie. Idéal pour les familles sans voiture ou pour compléter les transports en commun. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong> ou consultez notre <a href="/blog/taxi-antibes-numero-officiel">guide sur le numéro de taxi à Antibes</a>.
+  <strong>🚕 Transports scolaires :</strong> Notre <strong>service de taxi Antibes</strong> peut assurer les trajets réguliers vers les écoles pour vos enfants. Véhicules adaptés, chauffeurs professionnels, et ponctualité garantie. Idéal pour les familles sans voiture ou pour compléter les transports en commun. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong>.
 </div>
 
 ---
@@ -380,7 +380,7 @@ Pour les **transports scolaires vers les écoles d'Antibes**, notre **[service d
 
 ## 🔗 Liens internes utiles
 
-👉 **[Réserver un taxi pour transports scolaires](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi pour transports scolaires](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 👉 **[Quartiers Antibes](/blog/draft/vie-locale-entreprises/quartiers-antibes-guide-complet-2026)** : Découvrir les quartiers où se trouvent les écoles
 
@@ -486,7 +486,7 @@ Antibes dispose d'une **offre scolaire complète et de qualité** pour tous les 
 
 **N'hésitez pas à utiliser notre service de taxi** pour les transports scolaires de vos enfants, surtout si vous habitez dans les quartiers éloignés ou si vous n'avez pas de voiture. Notre service est adapté aux enfants, avec des véhicules équipés et des chauffeurs professionnels, garantissant la sécurité et la ponctualité pour vos trajets scolaires.
 
-👉 **[Réservez un taxi pour les transports scolaires](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réservez un taxi pour les transports scolaires](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 ---
 

@@ -13,7 +13,7 @@ language: "fr"
 
 Le centre-ville d'Antibes se parcourt souvent à pied, mais certains trajets deviennent vite moins simples : valises depuis la gare, retour tardif d'un restaurant, hôtel dans une rue peu accessible, rendez-vous avec un horaire précis, ou transfert depuis le Port Vauban.
 
-Cet article garde un angle volontairement local : **où et comment organiser une prise en charge en taxi dans le centre-ville d'Antibes**. Pour la présentation générale du service, consultez l'**[accueil Taxi Antibes Riviera](/)**. Pour réserver, utilisez la page **[réservation](/reservation)**. Pour les prix, la page de référence reste **[tarifs taxi Antibes](/tarifs)**.
+Cet article garde un angle volontairement local : **où et comment organiser une prise en charge en taxi dans le centre-ville d'Antibes**. Pour la présentation générale du service, consultez l'**[accueil Taxi Antibes Riviera](/)**. Pour réserver, utilisez la page **[réservation](/reservation)**. Pour les prix, la page de référence reste la **[grille des prix](/tarifs)**.
 
 <div class="info-box" style="border-left: 4px solid #0891b2;">
   <strong>📌 Rôle de cet article :</strong> guide pratique du centre-ville. Il ne remplace pas l'accueil, la page services, la page tarifs ou la réservation. Il sert à comprendre les zones de prise en charge locales : Vieil Antibes, Port Vauban, gare, hôtels, restaurants et rues piétonnes.
@@ -86,7 +86,7 @@ Pour une vision plus large des déplacements sans voiture à Antibes, consultez 
 
 - **[Accueil Taxi Antibes Riviera](/)** : présentation principale du service.
 - **[Réservation taxi Antibes](/reservation)** : organiser une course.
-- **[Tarifs taxi Antibes](/tarifs)** : page de référence pour les prix.
+- **[grille des prix](/tarifs)** : page de référence pour les prix.
 - **[Taxi Antibes numéro](/taxi-antibes-numero)** : appeler directement.
 - **[Services taxi Antibes](/services)** : transferts, aéroport, médical, trajets locaux.
 - **[Port Vauban ⇄ Aéroport Nice](/services/taxi-port-vauban-aeroport-nice)** : page service dédiée.
@@ -110,7 +110,7 @@ Pour une vision plus large des déplacements sans voiture à Antibes, consultez 
 <details class="mb-4">
   <summary><strong>Quelle page consulter pour connaître les prix ?</strong></summary>
   <div>
-    La page de référence est <a href="/tarifs">Tarifs taxi Antibes</a>. Cet article explique surtout les zones de prise en charge et les contraintes locales du centre-ville.
+    La page de référence est la <a href="/tarifs">grille des prix</a>. Cet article explique surtout les zones de prise en charge et les contraintes locales du centre-ville.
   </div>
 </details>
 

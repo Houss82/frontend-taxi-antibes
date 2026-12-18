@@ -159,7 +159,7 @@ export const sectorData = {
           url: "https://www.taxi-antibes.fr/reservation",
         },
         {
-          label: "Tarifs taxi Antibes",
+          label: "Grille tarifaire",
           url: "https://www.taxi-antibes.fr/tarifs",
         },
         {
@@ -389,7 +389,7 @@ export const sectorData = {
           url: "https://www.taxi-antibes.fr/reservation",
         },
         {
-          label: "Tarifs taxi Antibes",
+          label: "Grille tarifaire",
           url: "https://www.taxi-antibes.fr/tarifs",
         },
         {
@@ -626,7 +626,7 @@ export const sectorData = {
           url: "https://www.taxi-antibes.fr/reservation",
         },
         {
-          label: "Tarifs taxi Antibes",
+          label: "Grille tarifaire",
           url: "https://www.taxi-antibes.fr/tarifs",
         },
         {
@@ -844,7 +844,7 @@ export const sectorData = {
           url: "https://www.taxi-antibes.fr/reservation",
         },
         {
-          label: "Tarifs taxi Antibes",
+          label: "Grille tarifaire",
           url: "https://www.taxi-antibes.fr/tarifs",
         },
         {
@@ -1703,7 +1703,7 @@ export const sectorData = {
     hero: {
       title: "Taxi Gare SNCF Antibes",
       highlight: "Gare SNCF d'Antibes Juan-les-Pins",
-      subtitle: "Service de taxi officiel à la gare SNCF d'Antibes. Prise en charge immédiate 24/7, réservation à l'avance, tarifs transparents.",
+      subtitle: "Service de taxi à la gare SNCF d'Antibes. Prise en charge immédiate 24/7, réservation à l'avance, tarifs transparents.",
       image: "/taxi-gare-antibes-centre-ville.jpeg",
       imageAlt: "Taxi à la gare SNCF d'Antibes - Service de prise en charge immédiate",
     },

@@ -332,7 +332,6 @@ Pour réserver votre **[taxi à Antibes](/)** :
 - **En ligne** : [Formulaire de réservation](/reservation)
 - **WhatsApp** : [07 49 77 76 21](https://wa.me/33749777621)
 
-Consultez notre [guide complet sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel) pour toutes les informations.
 
 ---
 
@@ -419,7 +418,7 @@ Consultez notre [guide complet sur le numéro de taxi à Antibes](/blog/taxi-ant
       <span class="text-cyan-500 group-open:rotate-180">⌄</span>
     </summary>
     <div class="px-5 pb-5 bg-gray-50">
-      Le <strong>Polygone Riviera</strong> est situé à 10 minutes d'Antibes. Un <a href="/">taxi à Antibes</a> vous y dépose directement devant l'entrée et peut vous récupérer après vos achats (appelez le <a href="tel:+33749777621">07 49 77 76 21</a>). Consultez notre <a href="/blog/taxi-antibes-numero-officiel">guide sur le numéro de taxi à Antibes</a>.
+      Le <strong>Polygone Riviera</strong> est situé à 10 minutes d'Antibes. Un <a href="/">taxi à Antibes</a> vous y dépose directement devant l'entrée et peut vous récupérer après vos achats (appelez le <a href="tel:+33749777621">07 49 77 76 21</a>).
     </div>
   </details>
 
@@ -447,7 +446,7 @@ Consultez notre [guide complet sur le numéro de taxi à Antibes](/blog/taxi-ant
 
 ### Liens internes
 
-👉 **[Réserver un taxi à Antibes](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi à Antibes](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 👉 **[Guide complet week-end à Antibes](/blog/week-end-antibes-guide-complet-visites-transports-2025)** : Itinéraires et conseils pour votre séjour
 

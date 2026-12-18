@@ -31,6 +31,11 @@ const nextConfig = {
         destination: '/services/taxi-conventionne',
         permanent: true, // 301 redirect
       },
+      {
+        source: "/blog/taxi-antibes-numero-officiel",
+        destination: "/taxi-antibes-numero",
+        permanent: true, // 308 en Next.js 15
+      },
     ];
   },
 };

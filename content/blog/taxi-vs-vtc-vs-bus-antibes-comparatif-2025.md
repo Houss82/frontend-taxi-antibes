@@ -41,7 +41,7 @@ Pour aller plus loin :
 - **[Taxi Aéroport Nice](/services/taxi-aeroport-nice)** pour les transferts vers ou depuis l'aéroport ;
 - **[Taxi conventionné CPAM](/services/taxi-conventionne)** pour les trajets médicaux ;
 - **[Taxi Antibes numéro](/taxi-antibes-numero)** pour appeler directement ;
-- **[Tarifs taxi Antibes](/tarifs)** pour comprendre les prix.
+- **[comparer les prix](/tarifs)** pour comprendre les prix.
 
 ## VTC : pratique, mais variable
 

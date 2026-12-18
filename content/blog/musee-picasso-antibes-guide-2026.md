@@ -314,7 +314,7 @@ Pour vous rendre au **Musée Picasso Antibes** depuis votre hôtel ou l'aéropor
 - **Tarif taxi** : 8-12€ depuis le centre-ville
 
 <div class="highlight-box">
-  <strong>🚕 Accès Musée Picasso :</strong> Pour vous rendre au Musée Picasso, notre <strong>service de taxi Antibes</strong> vous dépose directement devant le musée sans vous soucier du stationnement. Le stationnement est très difficile dans le Vieux Antibes, surtout en été. Le taxi est la solution la plus pratique. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong> ou consultez notre <a href="/blog/taxi-antibes-numero-officiel">guide sur le numéro de taxi à Antibes</a>.
+  <strong>🚕 Accès Musée Picasso :</strong> Pour vous rendre au Musée Picasso, notre <strong>service de taxi Antibes</strong> vous dépose directement devant le musée sans vous soucier du stationnement. Le stationnement est très difficile dans le Vieux Antibes, surtout en été. Le taxi est la solution la plus pratique. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong>.
 </div>
 
 ---
@@ -392,7 +392,7 @@ Pour vous rendre au **Musée Picasso Antibes** depuis votre hôtel ou l'aéropor
 
 ## 🔗 Liens internes utiles
 
-👉 **[Réserver un taxi pour le Musée Picasso](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi pour le Musée Picasso](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 👉 **[Histoire Antibes](/blog/draft/vie-locale-entreprises/histoire-antibes-guide-complet-2026)** : Guide de l'histoire d'Antibes
 
@@ -496,7 +496,7 @@ Le **Musée Picasso** est l'un des musées les plus célèbres de la Côte d'Azu
 
 **N'hésitez pas à utiliser notre service de taxi** pour vous rendre au Musée Picasso, surtout en été où le stationnement est très difficile dans le Vieux Antibes. Notre service vous permet de profiter pleinement de votre visite sans vous soucier du transport ou du stationnement, et vous dépose directement devant le musée.
 
-👉 **[Réserver un taxi pour le Musée Picasso](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi pour le Musée Picasso](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 ---
 

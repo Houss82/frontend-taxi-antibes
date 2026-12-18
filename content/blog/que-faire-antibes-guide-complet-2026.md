@@ -647,7 +647,6 @@ Pour vos déplacements à Antibes, notre **[service de taxi Antibes](/)** vous a
 
 Si vous arrivez à la **gare d'Antibes** avec des bagages, le plus simple est souvent de commencer par le **Port Vauban** ou le **Vieux Antibes**, de déjeuner dans le centre, puis de rejoindre la **Salis** ou **Juan-les-Pins** en fin de journée. Le taxi devient surtout utile pour les portions moins agréables à pied : valises, soirée restaurant ou [transfert aéroport Nice](/services/taxi-aeroport-nice).
 
-👉 **Conseil :** Consultez notre [guide complet sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel) pour toutes les informations.
 
 ---
 
@@ -743,7 +742,7 @@ Si vous arrivez à la **gare d'Antibes** avec des bagages, le plus simple est so
 
 👉 **[Réserver un taxi Antibes](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
-👉 **[Prix taxi Antibes](/tarifs)** : Consultez nos tarifs transparents
+👉 **[exemples de prix](/tarifs)** : Consultez nos tarifs transparents
 
 👉 **[Guide week-end Antibes](/blog/week-end-antibes-guide-complet-visites-transports-2025)** : Itinéraire sur 2-3 jours
 
@@ -777,7 +776,7 @@ Si vous arrivez à la **gare d'Antibes** avec des bagages, le plus simple est so
 
 Le plus important est de ne pas sous-estimer les déplacements : Antibes se marche très bien dans le centre, mais la chaleur, les bagages, les enfants, les retours de plage et les horaires de train ou d'avion peuvent changer l'organisation d'une journée. Pour un **planning horaire détaillé sur 1 journée**, voir [Visiter Antibes en 1 jour](/blog/visiter-antibes-1-jour-guide-2026).
 
-👉 **Pour optimiser vos déplacements entre les attractions**, réservez un **[taxi Antibes](/)** au **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel).
+👉 **Pour optimiser vos déplacements entre les attractions**, réservez un **[taxi Antibes](/)** au **[07 49 77 76 21](tel:+33749777621)**.
 
 ---
 

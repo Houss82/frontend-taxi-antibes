@@ -398,7 +398,7 @@ Pour vous rendre aux **spas d'Antibes**, notre **[service de taxi Antibes](/)** 
 - Pas de problème de stationnement
 
 <div class="highlight-box">
-  <strong>🚕 Astuce détente :</strong> Pour une expérience spa complète, réservez votre taxi à l'avance pour l'aller et le retour. Après un soin relaxant, profitez du confort du taxi pour rentrer détendu. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong> ou consultez notre <a href="/blog/taxi-antibes-numero-officiel">guide sur le numéro de taxi à Antibes</a>.
+  <strong>🚕 Astuce détente :</strong> Pour une expérience spa complète, réservez votre taxi à l'avance pour l'aller et le retour. Après un soin relaxant, profitez du confort du taxi pour rentrer détendu. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong>.
 </div>
 
 ---
@@ -484,7 +484,7 @@ Pour vous rendre aux **spas d'Antibes**, notre **[service de taxi Antibes](/)** 
 
 ## 🔗 Liens internes utiles
 
-👉 **[Réserver un taxi Antibes](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi Antibes](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 👉 **[Que faire à Antibes quand il pleut](/blog/que-faire-antibes-pluie-guide-complet-2025)** : Les spas sont parfaits pour les jours de pluie
 
@@ -590,7 +590,7 @@ Antibes offre une **palette exceptionnelle de spas et centres de bien-être** po
 
 **N'hésitez pas à vous offrir un moment de bien-être** lors de votre séjour à Antibes. Que ce soit pour une pause détente après une journée de visites, pour célébrer un événement spécial, ou simplement pour prendre soin de vous, les spas d'Antibes sauront vous offrir une expérience mémorable.
 
-👉 **[Réservez un taxi pour vous rendre aux spas](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réservez un taxi pour vous rendre aux spas](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 ---
 

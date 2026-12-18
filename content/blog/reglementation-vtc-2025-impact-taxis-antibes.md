@@ -76,14 +76,14 @@ Ces chiffres proviennent des projections de la DREAL PACA (mise à jour novembre
 - **Suivi réglementaire en temps réel** : veille auprès de la préfecture 06.
 - **Flotte conforme** : contrôles techniques semestriels déjà effectués.
 - **Module de réservation 24/7** : <a href="https://www.taxi-antibes.fr/reservation">réserver un taxi Antibes</a>.
-- **Transparence tarifaire** : grille détaillée accessible sur la page [Tarifs Taxi Antibes](https://www.taxi-antibes.fr/tarifs).
+- **Transparence tarifaire** : grille détaillée accessible sur la page [grille tarifaire](https://www.taxi-antibes.fr/tarifs).
 - **Comptes professionnels** : contrats adaptés aux hôtels, entreprises et événements.
 
 ---
 
 ## 📞 7. Comment nous contacter ?
 
-- Téléphone direct : <a href="tel:+33749777621">07 49 77 76 21</a> – <a href="/blog/taxi-antibes-numero-officiel">Guide complet sur le numéro de taxi à Antibes</a>
+- Téléphone direct : <a href="tel:+33749777621">07 49 77 76 21</a> – <a href="/taxi-antibes-numero">appeler</a>
 - Formulaire : <a href="https://www.taxi-antibes.fr/contact">contact Taxi Antibes</a>
 - Résa immédiate : [réservez votre course en ligne](https://www.taxi-antibes.fr/reservation)
 
@@ -140,7 +140,7 @@ Retrouvez d’autres dossiers pratiques sur notre [blog Taxi Antibes](https://ww
 
 - [Accueil Taxi Antibes](https://www.taxi-antibes.fr)
 - [Réservation immédiate](https://www.taxi-antibes.fr/reservation)
-- [Numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel) : 07 49 77 76 21
+- [Ligne téléphonique](/taxi-antibes-numero) : 07 49 77 76 21
 - [Services taxi Antibes](https://www.taxi-antibes.fr/services)
 
 ---

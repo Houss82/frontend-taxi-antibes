@@ -321,7 +321,7 @@ Pour vous rendre au **Fort Carré Antibes**, réservez un **[taxi Antibes](/)** 
 - **Tarif taxi** : 10-15€ depuis le centre-ville
 
 <div class="highlight-box">
-  <strong>🚕 Accès Fort Carré :</strong> Pour vous rendre au Fort Carré, notre <strong>service de taxi Antibes</strong> vous dépose directement devant le fort sans vous soucier du stationnement. Le parking du Fort Carré est limité et payant en été. Le taxi est la solution la plus pratique. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong> ou consultez notre <a href="/blog/taxi-antibes-numero-officiel">guide sur le numéro de taxi à Antibes</a>.
+  <strong>🚕 Accès Fort Carré :</strong> Pour vous rendre au Fort Carré, notre <strong>service de taxi Antibes</strong> vous dépose directement devant le fort sans vous soucier du stationnement. Le parking du Fort Carré est limité et payant en été. Le taxi est la solution la plus pratique. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong>.
 </div>
 
 ---
@@ -399,7 +399,7 @@ Pour vous rendre au **Fort Carré Antibes**, réservez un **[taxi Antibes](/)** 
 
 ## 🔗 Liens internes utiles
 
-👉 **[Réserver un taxi pour le Fort Carré](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi pour le Fort Carré](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 👉 **[Histoire Antibes](/blog/draft/vie-locale-entreprises/histoire-antibes-guide-complet-2026)** : Guide de l'histoire d'Antibes
 
@@ -503,7 +503,7 @@ Le **Fort Carré** est une fortification militaire exceptionnelle qui témoigne 
 
 **N'hésitez pas à utiliser notre service de taxi** pour vous rendre au Fort Carré, surtout en été où le stationnement est limité. Notre service vous permet de profiter pleinement de votre visite sans vous soucier du transport ou du stationnement, et vous dépose directement devant le fort.
 
-👉 **[Réserver un taxi pour le Fort Carré](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi pour le Fort Carré](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 ---
 

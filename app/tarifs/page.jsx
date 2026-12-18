@@ -15,18 +15,18 @@ import {
 import { Outfit } from "next/font/google";
 
 export const metadata = {
-  title: "Prix Taxi Antibes : Tarifs 2026, Devis & Transferts Aéroport Nice",
+  title: "Tarifs et prix des courses à Antibes : devis 2026",
   description:
-    "Prix taxi Antibes et tarifs 2026 : courses locales, transferts aéroport Nice, Juan-les-Pins, Cannes, Monaco. Devis gratuit, prix annoncés à l'avance, service 24h/24.",
+    "Grille des tarifs à Antibes : prix des courses, estimations, prix fixes, suppléments et transferts aéroport Nice. Devis gratuit, montant annoncé à l'avance.",
   keywords:
-    "prix taxi antibes, tarif taxi antibes, tarifs taxi antibes, prix taxi antibes aéroport nice, taxi antibes tarif, taxi antibes prix",
+    "prix taxi antibes, tarif taxi antibes, tarifs courses antibes",
   alternates: {
     canonical: "/tarifs",
   },
   openGraph: {
-    title: "Prix Taxi Antibes : Tarifs 2026 & Devis",
+    title: "Tarifs et prix des courses à Antibes",
     description:
-      "Consultez les tarifs taxi Antibes : prix fixes, estimations et suppléments. Devis gratuit 24h/24.",
+      "Consultez la grille des courses au départ d'Antibes : prix fixes, estimations et suppléments. Devis 24h/24.",
     type: "website",
     locale: "fr_FR",
   },
@@ -298,56 +298,56 @@ export default function TarifsPage() {
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
+    mainEntity: [
       {
         "@type": "Question",
-        "name": "Quel est le prix d'un taxi à Antibes ?",
-        "acceptedAnswer": {
+        name: "Quel est le prix d'un taxi à Antibes ?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Le prix d'un taxi à Antibes dépend de la destination, de l'heure (jour/nuit) et des suppléments éventuels. Pour un prix exact, appelez le 07 49 77 76 21."
-        }
+          text: "Le prix d'un taxi à Antibes dépend de la destination, de l'heure (jour/nuit) et des suppléments éventuels. Pour un prix exact, appelez le 07 49 77 76 21.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Les tarifs taxi Antibes sont-ils fixes ?",
-        "acceptedAnswer": {
+        name: "Les tarifs sont-ils fixes à Antibes ?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Certains trajets peuvent être proposés en prix fixes selon la destination. D'autres varient selon l'horaire et la distance."
-        }
+          text: "Certains trajets peuvent être proposés en prix fixes selon la destination. D'autres varient selon l'horaire et la distance.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Comment obtenir un devis taxi Antibes ?",
-        "acceptedAnswer": {
+        name: "Comment obtenir un devis ?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Demandez un devis gratuit par téléphone au 07 49 77 76 21 ou via la réservation en ligne."
-        }
+          text: "Demandez un devis gratuit par téléphone au 07 49 77 76 21 ou via la réservation en ligne.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Quel est le tarif taxi Antibes la nuit ?",
-        "acceptedAnswer": {
+        name: "Quel est le tarif la nuit à Antibes ?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Le tarif taxi Antibes la nuit (22h-6h) inclut un supplément de 20% par rapport au tarif de jour. Pour connaître le prix exact selon votre destination, appelez le 07 49 77 76 21."
-        }
+          text: "La nuit (22h-6h), un supplément de 20 % s'applique par rapport au tarif de jour. Pour le prix exact selon la destination, appelez le 07 49 77 76 21.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Prix taxi Antibes → Aéroport Nice ?",
-        "acceptedAnswer": {
+        name: "Combien coûte un taxi d'Antibes à l'aéroport de Nice ?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Le prix pour un transfert taxi Antibes vers l'aéroport Nice dépend de votre adresse exacte à Antibes et de l'horaire. Un prix fixe peut être annoncé à l'avance. Appelez le 07 49 77 76 21 pour un devis précis."
-        }
+          text: "Le prix d'un transfert vers l'aéroport Nice dépend de l'adresse exacte à Antibes et de l'horaire. Un prix fixe peut être annoncé à l'avance. Appelez le 07 49 77 76 21 pour un devis.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Peut-on réserver un taxi à Antibes à l'avance ?",
-        "acceptedAnswer": {
+        name: "Peut-on réserver une course à l'avance ?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Oui, vous pouvez réserver un taxi à Antibes à l'avance, même plusieurs jours ou semaines avant votre déplacement. C'est particulièrement recommandé pour les transferts aéroport ou les trajets importants. Réservez au 07 49 77 76 21 ou via notre page réservation."
-        }
-      }
-    ]
+          text: "Oui, y compris plusieurs jours avant. Utile pour un vol ou un rendez-vous. Réservez au 07 49 77 76 21 ou via la page réservation.",
+        },
+      },
+    ],
   };
 
   return (
@@ -359,7 +359,7 @@ export default function TarifsPage() {
         }}
       />
       <PageLayout
-        title="Prix Taxi Antibes : Tarifs 2026, Devis & Transferts"
+        title="Tarifs et prix des courses à Antibes"
         subtitle="Tarifs transparents (jour/nuit), prix fixes et devis gratuit 24h/24."
         backgroundImage="/tarif.jpg"
       >
@@ -372,35 +372,41 @@ export default function TarifsPage() {
               >
                 Nos{" "}
                 <span className="font-semibold bg-gradient-to-r from-amber-400 via-gold-500 to-orange-400 bg-clip-text text-transparent">
-                  tarifs taxi Antibes
+                  tarifs
                 </span>
               </h2>
               <p className="text-gray-700 text-lg max-w-3xl mx-auto leading-relaxed">
-                Des tarifs transparents et compétitifs pour votre{" "}
-                <Link href="/" className="font-semibold text-cyan-700 underline hover:text-amber-700">
-                  taxi à Antibes
-                </Link>{" "}
-                pour tous vos déplacements depuis Antibes vers l'aéroport de Nice, Juan-les-Pins, Cannes, Monaco et toute la Côte d'Azur.
+                Grille valable pour les courses au départ d&apos;Antibes
+                (Juan-les-Pins, aéroport de Nice, Cannes, Monaco et Côte
+                d&apos;Azur). Découvrez également notre{" "}
+                <Link
+                  href="/"
+                  className="font-semibold text-cyan-700 underline hover:text-amber-700"
+                >
+                  service de taxi à Antibes
+                </Link>
+                .
               </p>
             </div>
 
             {/* Bloc SEO en haut */}
             <section className="max-w-4xl mx-auto mt-8 p-6 rounded-2xl border border-cyan-100 bg-cyan-50">
               <h2 className="text-2xl md:text-3xl font-semibold text-cyan-800 mb-3 text-center">
-                Tarifs taxi Antibes : estimations et prix fixes
+                Estimations et prix fixes depuis Antibes
               </h2>
 
               <p className="text-gray-700 mt-3 leading-relaxed">
-                Vous cherchez le <strong>prix d'un taxi à Antibes</strong> ou un{" "}
-                <strong>tarif taxi Antibes</strong> clair ? Sur cette page, vous trouverez
-                nos <strong>tarifs taxi Antibes</strong> les plus demandés (courses locales,
-                transferts aéroport Nice, Juan-les-Pins, Cannes, Monaco…), avec des{" "}
-                <strong>prix annoncés à l'avance</strong>.
+                Vous cherchez le <strong>prix d&apos;un taxi à Antibes</strong>{" "}
+                ou un tarif clair avant de réserver ? Voici les estimations les
+                plus demandées (courses locales, aéroport Nice, Juan-les-Pins,
+                Cannes, Monaco), avec un{" "}
+                <strong>montant annoncé à l&apos;avance</strong> quand le trajet
+                le permet.
               </p>
 
               <p className="text-gray-700 mt-3 leading-relaxed">
-                Le <strong>prix taxi Antibes</strong> dépend principalement de la destination,
-                de l'horaire (jour/nuit) et des éventuels suppléments (bagages, attente…).
+                Le prix dépend surtout de la destination, de l&apos;horaire
+                (jour/nuit) et des suppléments (bagages, attente…).
               </p>
 
               <div className="mt-4 flex flex-col sm:flex-row gap-3 justify-center">
@@ -422,13 +428,19 @@ export default function TarifsPage() {
             {/* Section Prix Populaires */}
             <section className="max-w-4xl mx-auto mt-10">
               <h2 className="text-2xl font-semibold text-cyan-800 mb-2">
-                Tarifs taxi Antibes les plus demandés
+                Exemples de prix les plus demandés
               </h2>
 
               <p className="text-gray-700 mt-2 mb-4">
-                Voici des exemples de <strong>prix taxi Antibes</strong> fréquemment demandés.
-                Pour un <strong>tarif taxi Antibes</strong> exact selon votre adresse et l'horaire,
-                appelez le <a className="underline font-semibold text-cyan-600 hover:text-amber-600" href="tel:+33749777621">07 49 77 76 21</a>.
+                Retrouvez les prix de nos trajets les plus demandés. Pour un
+                tarif exact selon l&apos;adresse et l&apos;horaire, appelez le{" "}
+                <a
+                  className="underline font-semibold text-cyan-600 hover:text-amber-600"
+                  href="tel:+33749777621"
+                >
+                  07 49 77 76 21
+                </a>
+                .
               </p>
 
               <ul className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -471,7 +483,8 @@ export default function TarifsPage() {
 
             {/* Phrase avant tableau */}
             <p className="text-gray-700 max-w-4xl mx-auto mt-6 text-center">
-              Les <strong>tarifs taxi Antibes</strong> ci-dessous couvrent Antibes, Juan-les-Pins et les principales destinations de la Côte d'Azur.
+              Les montants ci-dessous couvrent Antibes, Juan-les-Pins et les
+              principales destinations de la Côte d&apos;Azur.
             </p>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-8">
@@ -593,11 +606,11 @@ export default function TarifsPage() {
             >
               Nos{" "}
               <span className="font-semibold bg-gradient-to-r from-amber-400 via-gold-500 to-orange-400 bg-clip-text text-transparent">
-                véhicules taxi Antibes
+                véhicules
               </span>
             </h2>
             <p className="text-gray-700 text-lg max-w-2xl mx-auto leading-relaxed">
-              Une flotte variée taxi Antibes pour s'adapter à tous vos besoins
+              Une flotte adaptée au nombre de passagers et aux bagages
             </p>
           </div>
 
@@ -692,97 +705,142 @@ export default function TarifsPage() {
       {/* Section Comment est calculé le prix */}
       <section className="max-w-4xl mx-auto mt-10 p-6 bg-white border border-cyan-100 rounded-2xl">
         <h2 className="text-2xl font-semibold text-cyan-800 mb-3">
-          Comment est calculé le prix d'un taxi à Antibes ?
+          Comment est calculé le prix d&apos;un taxi à Antibes ?
         </h2>
         <p className="text-gray-700 mt-2 leading-relaxed">
-          Le <strong>prix taxi Antibes</strong> dépend de la distance, de l'horaire (jour/nuit),
-          et des éventuels suppléments (bagages, attente, jours fériés…). Pour certains trajets,
-          un <strong>tarif fixe</strong> peut être annoncé à l'avance.
+          Le prix dépend de la distance, de l&apos;horaire (jour/nuit) et des
+          suppléments (bagages, attente, jours fériés). Pour certains trajets,
+          un <strong>tarif fixe</strong> peut être annoncé à l&apos;avance.
         </p>
         <p className="text-gray-700 mt-2 leading-relaxed">
-          Pour connaître le <strong>tarif taxi Antibes</strong> exact selon votre adresse de départ,
-          l'horaire et le nombre de passagers, appelez le{" "}
-          <a className="underline font-semibold text-cyan-600 hover:text-amber-600" href="tel:+33749777621">
+          Pour le montant exact selon l&apos;adresse de départ, l&apos;horaire
+          et le nombre de passagers, appelez le{" "}
+          <a
+            className="underline font-semibold text-cyan-600 hover:text-amber-600"
+            href="tel:+33749777621"
+          >
             07 49 77 76 21
-          </a>.
+          </a>
+          .
         </p>
       </section>
 
       {/* FAQ Section */}
       <section className="max-w-4xl mx-auto mt-12 py-16 px-6">
         <h2 className="text-2xl md:text-3xl font-semibold text-cyan-800 mb-6">
-          FAQ – Prix et tarif taxi Antibes
+          Questions fréquentes sur les tarifs
         </h2>
 
         <div className="mt-4 space-y-4">
           <details className="p-4 bg-white border border-cyan-100 rounded-xl hover:shadow-md transition-shadow">
             <summary className="font-semibold cursor-pointer text-cyan-700 hover:text-cyan-800">
-              Quel est le prix d'un taxi à Antibes ?
+              Quel est le prix d&apos;un taxi à Antibes ?
             </summary>
             <p className="text-gray-700 mt-2 leading-relaxed">
-              Le <strong>prix taxi Antibes</strong> dépend de la destination, de l'heure (jour/nuit)
-              et des suppléments éventuels (bagages, attente…). Pour un prix exact, appelez le{" "}
-              <a className="underline font-semibold text-cyan-600 hover:text-amber-600" href="tel:+33749777621">07 49 77 76 21</a>.
+              Le prix d&apos;un taxi à Antibes dépend de la destination, de
+              l&apos;heure (jour/nuit) et des suppléments éventuels. Pour un
+              prix exact, appelez le{" "}
+              <a
+                className="underline font-semibold text-cyan-600 hover:text-amber-600"
+                href="tel:+33749777621"
+              >
+                07 49 77 76 21
+              </a>
+              .
             </p>
           </details>
 
           <details className="p-4 bg-white border border-cyan-100 rounded-xl hover:shadow-md transition-shadow">
             <summary className="font-semibold cursor-pointer text-cyan-700 hover:text-cyan-800">
-              Les tarifs taxi Antibes sont-ils fixes ?
+              Les tarifs sont-ils fixes à Antibes ?
             </summary>
             <p className="text-gray-700 mt-2 leading-relaxed">
-              Certains trajets peuvent être proposés en <strong>prix fixes</strong> (selon destination).
-              Sinon, le tarif dépend des conditions (jour/nuit, distance). Consultez notre tableau de tarifs
-              pour voir les destinations avec prix fixes.
+              Certains trajets peuvent être proposés en prix fixes selon la
+              destination. D&apos;autres varient selon l&apos;horaire et la
+              distance.
             </p>
           </details>
 
           <details className="p-4 bg-white border border-cyan-100 rounded-xl hover:shadow-md transition-shadow">
             <summary className="font-semibold cursor-pointer text-cyan-700 hover:text-cyan-800">
-              Comment obtenir un devis taxi Antibes ?
+              Comment obtenir un devis ?
             </summary>
             <p className="text-gray-700 mt-2 leading-relaxed">
-              Vous pouvez demander un <strong>devis gratuit</strong> par téléphone au{" "}
-              <a className="underline font-semibold text-cyan-600 hover:text-amber-600" href="tel:+33749777621">07 49 77 76 21</a>{" "}
-              ou via la <Link href="/reservation" className="underline font-semibold text-cyan-600 hover:text-amber-600">page réservation</Link>.
-            </p>
-          </details>
-
-          <details className="p-4 bg-white border border-cyan-100 rounded-xl hover:shadow-md transition-shadow">
-            <summary className="font-semibold cursor-pointer text-cyan-700 hover:text-cyan-800">
-              Quel est le tarif taxi Antibes la nuit ?
-            </summary>
-            <p className="text-gray-700 mt-2 leading-relaxed">
-              Le <strong>tarif taxi Antibes la nuit</strong> (22h-6h) inclut un supplément de 20% par rapport au tarif de jour.
-              Pour connaître le prix exact selon votre destination, appelez le{" "}
-              <a className="underline font-semibold text-cyan-600 hover:text-amber-600" href="tel:+33749777621">07 49 77 76 21</a>.
-            </p>
-          </details>
-
-          <details className="p-4 bg-white border border-cyan-100 rounded-xl hover:shadow-md transition-shadow">
-            <summary className="font-semibold cursor-pointer text-cyan-700 hover:text-cyan-800">
-              Prix taxi Antibes → Aéroport Nice ?
-            </summary>
-            <p className="text-gray-700 mt-2 leading-relaxed">
-              Le <strong>prix pour un transfert taxi Antibes vers l&apos;aéroport Nice</strong> dépend de votre adresse exacte à Antibes et de l&apos;horaire.
-              Un prix fixe peut être annoncé à l&apos;avance. Voir aussi la page{" "}
-              <Link href="/services/taxi-aeroport-nice" className="underline font-semibold text-cyan-600 hover:text-amber-600">
-                taxi Antibes aéroport Nice
+              Demandez un devis gratuit par téléphone au{" "}
+              <a
+                className="underline font-semibold text-cyan-600 hover:text-amber-600"
+                href="tel:+33749777621"
+              >
+                07 49 77 76 21
+              </a>{" "}
+              ou via la{" "}
+              <Link
+                href="/reservation"
+                className="underline font-semibold text-cyan-600 hover:text-amber-600"
+              >
+                réservation en ligne
               </Link>
-              {" "}ou appelez le{" "}
-              <a className="underline font-semibold text-cyan-600 hover:text-amber-600" href="tel:+33749777621">07 49 77 76 21</a> pour un devis précis.
+              .
             </p>
           </details>
 
           <details className="p-4 bg-white border border-cyan-100 rounded-xl hover:shadow-md transition-shadow">
             <summary className="font-semibold cursor-pointer text-cyan-700 hover:text-cyan-800">
-              Peut-on réserver un taxi à Antibes à l'avance ?
+              Quel est le tarif la nuit à Antibes ?
             </summary>
             <p className="text-gray-700 mt-2 leading-relaxed">
-              Oui, vous pouvez <strong>réserver un taxi à Antibes à l'avance</strong>, même plusieurs jours ou semaines avant votre déplacement.
-              C'est particulièrement recommandé pour les transferts aéroport ou les trajets importants. Réservez au{" "}
-              <a className="underline font-semibold text-cyan-600 hover:text-amber-600" href="tel:+33749777621">07 49 77 76 21</a>{" "}
-              ou via notre <Link href="/reservation" className="underline font-semibold text-cyan-600 hover:text-amber-600">page réservation</Link>.
+              La nuit (22h-6h), un supplément de 20 % s&apos;applique par
+              rapport au tarif de jour. Pour le prix exact selon la destination,
+              appelez le{" "}
+              <a
+                className="underline font-semibold text-cyan-600 hover:text-amber-600"
+                href="tel:+33749777621"
+              >
+                07 49 77 76 21
+              </a>
+              .
+            </p>
+          </details>
+
+          <details className="p-4 bg-white border border-cyan-100 rounded-xl hover:shadow-md transition-shadow">
+            <summary className="font-semibold cursor-pointer text-cyan-700 hover:text-cyan-800">
+              Combien coûte un taxi d&apos;Antibes à l&apos;aéroport de Nice ?
+            </summary>
+            <p className="text-gray-700 mt-2 leading-relaxed">
+              Le prix d&apos;un transfert vers l&apos;aéroport Nice dépend de
+              l&apos;adresse exacte à Antibes et de l&apos;horaire. Un prix fixe
+              peut être annoncé à l&apos;avance. Appelez le{" "}
+              <a
+                className="underline font-semibold text-cyan-600 hover:text-amber-600"
+                href="tel:+33749777621"
+              >
+                07 49 77 76 21
+              </a>{" "}
+              pour un devis.
+            </p>
+          </details>
+
+          <details className="p-4 bg-white border border-cyan-100 rounded-xl hover:shadow-md transition-shadow">
+            <summary className="font-semibold cursor-pointer text-cyan-700 hover:text-cyan-800">
+              Peut-on réserver une course à l&apos;avance ?
+            </summary>
+            <p className="text-gray-700 mt-2 leading-relaxed">
+              Oui, y compris plusieurs jours avant. Utile pour un vol ou un
+              rendez-vous. Réservez au{" "}
+              <a
+                className="underline font-semibold text-cyan-600 hover:text-amber-600"
+                href="tel:+33749777621"
+              >
+                07 49 77 76 21
+              </a>{" "}
+              ou via la{" "}
+              <Link
+                href="/reservation"
+                className="underline font-semibold text-cyan-600 hover:text-amber-600"
+              >
+                page réservation
+              </Link>
+              .
             </p>
           </details>
         </div>

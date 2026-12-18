@@ -182,7 +182,7 @@ Pour réserver votre **taxi Antibes vers Beaulieu-sur-Mer** :
 
 👉 **[Réserver un taxi Antibes Beaulieu-sur-Mer](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
-👉 **[Prix taxi Antibes](/tarifs)** : Consultez nos tarifs transparents
+👉 **[exemples de prix](/tarifs)** : Consultez nos tarifs transparents
 
 ---
 

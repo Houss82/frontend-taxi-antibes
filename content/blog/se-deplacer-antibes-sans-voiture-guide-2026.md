@@ -56,7 +56,7 @@ Pour les besoins précis, les pages de référence sont :
 - **[Taxi Aéroport Nice](/services/taxi-aeroport-nice)** pour les transferts avec bagages ou horaires de vol ;
 - **[Taxi conventionné CPAM](/services/taxi-conventionne)** pour les trajets médicaux avec prescription ;
 - **[Taxi Antibes numéro](/taxi-antibes-numero)** pour appeler directement ;
-- **[Tarifs taxi Antibes](/tarifs)** pour comprendre la tarification ;
+- **[grille tarifaire](/tarifs)** pour comprendre la tarification ;
 - **[Réservation](/reservation)** pour organiser un trajet à l'avance.
 
 ## Quel transport choisir selon la situation ?

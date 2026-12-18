@@ -82,7 +82,7 @@ Pour éviter de multiplier les pages qui disent la même chose, voici la bonne p
     <li><strong>Transport médical :</strong> <a href="/services/taxi-conventionne">Taxi conventionné CPAM</a></li>
     <li><strong>Port Vauban vers aéroport :</strong> <a href="/services/taxi-port-vauban-aeroport-nice">Port Vauban ⇄ Aéroport Nice</a></li>
     <li><strong>Appeler directement :</strong> <a href="/taxi-antibes-numero">Numéro officiel Taxi Antibes</a></li>
-    <li><strong>Comparer les prix :</strong> <a href="/tarifs">Tarifs taxi Antibes</a></li>
+    <li><strong>Comparer les prix :</strong> <a href="/tarifs">comparer les prix</a></li>
     <li><strong>Réserver :</strong> <a href="/reservation">Formulaire de réservation</a></li>
   </ul>
 </div>

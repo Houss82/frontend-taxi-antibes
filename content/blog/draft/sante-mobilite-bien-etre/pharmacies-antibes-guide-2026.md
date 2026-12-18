@@ -343,8 +343,7 @@ Pour vous rendre aux **pharmacies d'Antibes**, notre **[service de taxi Antibes]
 - Disponibilité 24h/24 pour les urgences
 
 <div class="highlight-box">
-  <strong>🚕 Service urgence :</strong> Pour vous rendre à une <strong>pharmacie de garde en urgence</strong>, notre service de taxi est disponible 24h/24. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong> pour une prise en charge rapide. Consultez notre <a href="/blog/taxi-antibes-numero-officiel">guide sur le numéro de taxi à Antibes</a>.
-</div>
+  <strong>🚕 Service urgence :</strong> Pour vous rendre à une <strong>pharmacie de garde en urgence</strong>, notre service de taxi est disponible 24h/24. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong> pour une prise en charge rapide.</div>
 
 ---
 
@@ -429,7 +428,7 @@ Pour vous rendre aux **pharmacies d'Antibes**, notre **[service de taxi Antibes]
 
 ## 🔗 Liens internes utiles
 
-👉 **[Réserver un taxi Antibes](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi Antibes](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 👉 **[Centres médicaux Antibes](/blog/draft/sante-mobilite-bien-etre/centres-medicaux-antibes-guide-2026)** : Guide des centres médicaux
 
@@ -535,7 +534,7 @@ Le **système de garde** fonctionne efficacement pour assurer une continuité de
 
 **N'hésitez pas à consulter votre pharmacien** pour des conseils sur les médicaments, les produits de parapharmacie, ou pour toute question de santé. Les pharmacies d'Antibes proposent également des services spécialisés comme la vaccination ou les tests de dépistage pour votre confort et votre santé.
 
-👉 **[Réservez un taxi pour vous rendre aux pharmacies](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réservez un taxi pour vous rendre aux pharmacies](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 ---
 

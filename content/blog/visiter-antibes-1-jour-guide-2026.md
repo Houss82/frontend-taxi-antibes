@@ -257,7 +257,7 @@ Le **centre se fait à pied** ; le taxi devient utile pour des **portions préci
 - **Téléphone** : [07 49 77 76 21](tel:+33749777621) (24h/24)
 - **Réservation** : [formulaire en ligne](/reservation)
 
-👉 Bus, marche, vélo et alternatives : [se déplacer à Antibes sans voiture](/blog/se-deplacer-antibes-sans-voiture-guide-2026). Numéro et zones : [guide pratique taxi Antibes](/blog/taxi-antibes-numero-officiel).
+👉 Bus, marche, vélo et alternatives : [se déplacer à Antibes sans voiture](/blog/se-deplacer-antibes-sans-voiture-guide-2026). Voir aussi le [service de taxi à Antibes](/).
 
 ---
 
@@ -388,7 +388,7 @@ Le **centre se fait à pied** ; le taxi devient utile pour des **portions préci
 
 Un taxi local aide sur les **trajets ponctuels** (gare, Juan-les-Pins, soirée) sans remplacer la marche dans le centre.
 
-👉 **[Réserver un taxi](/reservation)** — [07 49 77 76 21](tel:+33749777621) · [Guide numéro taxi](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi](/reservation)** — [07 49 77 76 21](tel:+33749777621)
 
 ---
 

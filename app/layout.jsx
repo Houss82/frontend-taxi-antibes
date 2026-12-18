@@ -23,7 +23,7 @@ export async function generateMetadata() {
   const siteUrl = "https://www.taxi-antibes.fr"; // ✅ Version canonique avec www
   const siteName = "Taxi Antibes Riviera";
   const defaultDescription =
-    "Service de taxi officiel à Antibes. Transferts aéroport Nice, courses locales, Juan-les-Pins, Cannes, Monaco. Réservation 24h/24 - Chauffeurs professionnels - Tarifs transparents.";
+    "Service de taxi à Antibes. Transferts aéroport Nice, courses locales, Juan-les-Pins, Cannes, Monaco. Réservation 24h/24 - Chauffeurs professionnels - Tarifs transparents.";
 
   return {
     metadataBase: new URL("https://www.taxi-antibes.fr"), // ✅ Version canonique avec www
@@ -99,6 +99,7 @@ export default function RootLayout({ children }) {
     "@type": "TaxiService",
     "@id": "https://www.taxi-antibes.fr/#business",
     name: "Taxi Antibes Riviera",
+    legalName: "JO SERVICES 06",
     url: "https://www.taxi-antibes.fr", // ✅ Version canonique avec www
     telephone: "+33749777621",
     priceRange: "€€",
@@ -117,11 +118,15 @@ export default function RootLayout({ children }) {
     },
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Antibes",
-      postalCode: "06600",
+      streetAddress: "1 Chemin du Saut, Les Bastides du Golf",
+      addressLocality: "Opio",
+      postalCode: "06650",
       addressCountry: "FR",
     },
-    sameAs: ["https://maps.app.goo.gl/gAA4M31jtVcsY3Km9"],
+    sameAs: [
+      "https://maps.app.goo.gl/gAA4M31jtVcsY3Km9",
+      "https://hoodspot.fr/taxi/taxi-antibes-81901839100022/",
+    ],
   };
 
   return (

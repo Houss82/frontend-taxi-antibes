@@ -489,7 +489,7 @@ Pour vous rendre aux **événements associatifs à Antibes** ou aux réunions d'
 - Confort et ponctualité garantis
 
 <div class="highlight-box">
-  <strong>🚕 Astuce :</strong> Pour les événements associatifs en soirée ou les réunions régulières, réservez votre taxi à l'avance pour garantir votre disponibilité. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong> ou consultez notre <a href="/blog/taxi-antibes-numero-officiel">guide sur le numéro de taxi à Antibes</a>.
+  <strong>🚕 Astuce :</strong> Pour les événements associatifs en soirée ou les réunions régulières, réservez votre taxi à l'avance pour garantir votre disponibilité. Appelez le <strong><a href="tel:+33749777621">07 49 77 76 21</a></strong>.
 </div>
 
 ---
@@ -569,7 +569,7 @@ Pour vous rendre aux **événements associatifs à Antibes** ou aux réunions d'
 
 ## 🔗 Liens internes utiles
 
-👉 **[Réserver un taxi Antibes](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réserver un taxi Antibes](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 👉 **[Événements Antibes](/blog/draft/vie-locale-entreprises/evenements-antibes-calendrier-2026)** : Calendrier complet des événements
 
@@ -675,7 +675,7 @@ La **vie associative à Antibes** est exceptionnellement riche et dynamique, ave
 
 **Ne manquez pas les événements associatifs** qui rythment la vie locale tout au long de l'année : concerts, spectacles, compétitions sportives, actions solidaires et fêtes de quartier. Ces événements sont ouverts à tous et sont une excellente occasion de découvrir la vie associative et de rencontrer les associations.
 
-👉 **[Réservez un taxi pour vous rendre aux événements associatifs](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 **[Réservez un taxi pour vous rendre aux événements associatifs](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 ---
 

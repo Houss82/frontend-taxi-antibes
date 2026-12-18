@@ -16,4 +16,4 @@ En effet, un chauffeur local connaît mieux les conditions de circulation, les a
 
 Dans ce cas, vous pouvez par exemple consulter <a href="https://taxi-nice-06.com/">un taxi à Nice</a> pour voir les disponibilités et organiser votre trajet selon vos besoins.
 
-Pour un départ ou une arrivée à Antibes, contactez-nous au **[07 49 77 76 21](tel:+33749777621)** ou consultez notre page sur le [numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel).
+Pour un départ ou une arrivée à Antibes, contactez-nous au **[07 49 77 76 21](tel:+33749777621)** ou [réserver par téléphone](/taxi-antibes-numero).

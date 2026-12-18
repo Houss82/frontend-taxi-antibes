@@ -73,6 +73,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/mentions-legales`,
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+    {
       url: `${baseUrl}/taxi-antibes-numero`,
       lastModified: new Date(),
       changeFrequency: "monthly",

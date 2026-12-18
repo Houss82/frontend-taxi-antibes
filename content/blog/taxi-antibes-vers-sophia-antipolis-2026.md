@@ -185,7 +185,7 @@ Les tarifs dépendent du véhicule (Classe E, GLC, van 7 places), de l'horaire (
   </table>
 </div>
 
-_Tarifs indicatifs — devis personnalisé sur demande. Consultez aussi la page [Prix taxi Antibes](/tarifs)._
+_Tarifs indicatifs — devis personnalisé sur demande. Consultez aussi la page [exemples de prix](/tarifs)._
 
 ### Service entreprises
 

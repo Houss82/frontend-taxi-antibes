@@ -249,7 +249,7 @@ Vous choisissez la formule qui vous convient :
 
 La réservation est simple et rapide :
 
-1. **Contactez-nous** via le [formulaire de réservation](/reservation) ou par téléphone au **[07 49 77 76 21](tel:+33749777621)**. Consultez notre [guide complet sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel) pour toutes les informations.
+1. **Contactez-nous** via le [formulaire de réservation](/reservation) ou par téléphone au **[07 49 77 76 21](tel:+33749777621)**.
 2. **Précisez votre destination** exacte à Saint-Tropez (port, plage, hôtel, restaurant, etc.), votre horaire et le véhicule souhaité.
 3. **Pour les événements** (Les Voiles de Saint-Tropez, etc.), réservez **à l'avance** pour garantir votre disponibilité.
 4. **Recevez un SMS de confirmation** avec le nom du chauffeur et le numéro de véhicule.
@@ -570,7 +570,7 @@ Notre expertise locale, nos véhicules Mercedes confortables et notre service pe
 
 👉 <a href="/reservation">Réservez dès maintenant votre transfert vers Saint-Tropez</a>
 
-👉 <a href="/contact">Contactez-nous pour toute question</a> – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 <a href="/contact">Contactez-nous pour toute question</a> – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 ---
 

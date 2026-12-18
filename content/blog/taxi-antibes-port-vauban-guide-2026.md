@@ -298,7 +298,7 @@ Pour une promenade le long des quais :
 
 👉 **[Réserver un taxi Antibes Port Vauban](/reservation)** – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
-👉 **[Prix taxi Antibes](/tarifs)** : Consultez nos tarifs transparents
+👉 **[exemples de prix](/tarifs)** : Consultez nos tarifs transparents
 
 👉 **[Taxi Antibes centre-ville](/blog/taxi-antibes-centre-ville-guide-2026)** : Guide complet
 

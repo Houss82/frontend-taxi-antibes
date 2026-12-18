@@ -45,7 +45,7 @@ _Cannes, ville emblématique de la Côte d'Azur avec sa célèbre Croisette et s
 - **Durée moyenne : 15 à 20 minutes** (indicative, selon le trafic)  
 - **Distance : 10-12 km**  
 - **Itinéraire : Route côtière ou autoroute A8**  
-- **Tarif :** annoncé à la réservation — voir la page [Tarifs taxi Antibes](/tarifs)
+- **Tarif :** annoncé à la réservation — voir la page [exemples de prix](/tarifs)
 </div>
 
 Nos chauffeurs adaptent le trajet selon :
@@ -252,7 +252,7 @@ Vous choisissez la formule qui vous convient :
 
 La réservation est simple et rapide :
 
-1. **Contactez-nous** via le [formulaire de réservation](/reservation) ou par téléphone au **[07 49 77 76 21](tel:+33749777621)**. Consultez notre [guide complet sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel) pour toutes les informations.
+1. **Contactez-nous** via le [formulaire de réservation](/reservation) ou par téléphone au **[07 49 77 76 21](tel:+33749777621)**.
 2. **Précisez votre destination** exacte dans Cannes (hôtel, Palais des Festivals, restaurant, etc.), votre horaire et le véhicule souhaité.
 3. **Pour les événements** (Festival de Cannes, etc.), réservez **à l'avance** pour garantir votre disponibilité.
 4. **Recevez un SMS de confirmation** avec le nom du chauffeur et le numéro de véhicule.
@@ -433,7 +433,7 @@ Les tarifs varient selon plusieurs critères :
 
 👉 Le **tarif est annoncé à la réservation**, selon l’adresse de départ, le lieu exact à Cannes et l’horaire.
 
-👉 Consultez la page <a href="/tarifs">Tarifs taxi Antibes</a> pour les exemples de prix, ou <a href="/reservation">demandez un devis</a>.
+👉 Consultez les <a href="/tarifs">exemples de prix</a>, ou <a href="/reservation">demandez un devis</a>.
 
 ---
 
@@ -470,7 +470,7 @@ Les tarifs varient selon plusieurs critères :
 
 👉 <a href="/secteurs/cannes">📍 Page secteur Cannes : services, établissements et informations locales</a>
 
-👉 <a href="/tarifs">Tarifs taxi Antibes</a>
+👉 <a href="/tarifs">exemples de prix</a>
 
 👉 <a href="/services">Nos services premium</a>
 
@@ -566,7 +566,7 @@ Notre proximité géographique (seulement 10 km), notre expertise locale, nos v�
 
 👉 <a href="/reservation">Réservez dès maintenant votre transfert vers Cannes</a>
 
-👉 <a href="/contact">Contactez-nous pour toute question</a> – Appelez le **[07 49 77 76 21](tel:+33749777621)** ou consultez notre [guide sur le numéro de taxi à Antibes](/blog/taxi-antibes-numero-officiel)
+👉 <a href="/contact">Contactez-nous pour toute question</a> – Appelez le **[07 49 77 76 21](tel:+33749777621)**
 
 ---
 
