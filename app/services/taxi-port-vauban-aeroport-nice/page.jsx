@@ -122,7 +122,16 @@ export default function TaxiPortVaubanAeroportNicePage() {
                   >
                     guide complet du Port Vauban
                   </Link>
-                  .
+                  . Pour vos autres déplacements depuis le port ou le
+                  centre-ville, notre{" "}
+                  <Link
+                    href="/"
+                    className="text-cyan-700 underline font-semibold hover:text-amber-700"
+                  >
+                    service de taxi à Antibes
+                  </Link>{" "}
+                  vous accompagne également vers les gares, hôtels et communes
+                  environnantes.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Button

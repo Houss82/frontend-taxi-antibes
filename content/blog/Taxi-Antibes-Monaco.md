@@ -18,7 +18,7 @@ keywords:
 ---
 
 <div class="info-box" style="border-left: 4px solid #0891b2;">
-  <strong>📌 Angle de cet article :</strong> guide pour <strong>préparer</strong> un trajet Antibes ↔ Monaco (départ, dépose, infos à donner, circulation, retour). Pour <strong>réserver</strong> la course, utilisez la page <a href="/secteurs/monaco"><strong>taxi Antibes vers Monaco</strong></a>. Pour un vol, voir le <a href="/services/taxi-aeroport-nice">taxi vers l'aéroport Nice depuis Antibes</a>.
+  <strong>📌 Angle de cet article :</strong> guide pour <strong>préparer</strong> un trajet Antibes ↔ Monaco (départ, dépose, infos à donner, circulation, retour). Pour <strong>réserver</strong> la course, utilisez la page <a href="/secteurs/monaco"><strong>taxi Antibes vers Monaco</strong></a>. Pour un vol, voir le <a href="/services/taxi-aeroport-nice">taxi vers l'aéroport Nice depuis Antibes</a>. Service général : <a href="/">taxi à Antibes</a>.
 </div>
 
 Le trajet Antibes ↔ Monaco se prépare surtout par les **adresses** : d’où l’on part, où l’on se fait déposer, et ce que l’on communique avant le départ. La circulation autour de Monaco varie selon l’heure et les événements : une **marge** est utile, sans qu’aucune durée ne soit garantie.

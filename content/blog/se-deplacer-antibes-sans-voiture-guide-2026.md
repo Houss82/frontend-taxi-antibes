@@ -18,7 +18,7 @@ Cet article est la **page principale du site sur la mobilité sans voiture à An
 
 <div class="info-box" style="background-color: #f0f9ff; border-left: 4px solid #0ea5e9; padding: 1.5rem; margin: 2rem 0;">
   <strong style="font-size: 1.125rem; color: #0c4a6e;">Page de référence mobilité :</strong>
-  <p style="margin-top: 0.75rem; margin-bottom: 0;">Ce guide couvre la mobilité générale sans voiture. Pour comparer rapidement taxi, VTC, bus et train, consultez le <a href="/blog/taxi-vs-vtc-vs-bus-antibes-comparatif-2025">comparatif dédié</a>. Pour réserver un taxi, utilisez plutôt les pages <a href="/services">services</a>, <a href="/reservation">réservation</a>, <a href="/services/taxi-aeroport-nice">aéroport Nice</a> ou <a href="/services/taxi-conventionne">taxi conventionné</a>.</p>
+  <p style="margin-top: 0.75rem; margin-bottom: 0;">Ce guide couvre la mobilité générale sans voiture. Pour comparer rapidement taxi, VTC, bus et train, consultez le <a href="/blog/taxi-vs-vtc-vs-bus-antibes-comparatif-2025">comparatif dédié</a>. Pour réserver un taxi, utilisez plutôt l’<a href="/">accueil Taxi Antibes Riviera</a> ou les pages <a href="/services">services</a>, <a href="/reservation">réservation</a>, <a href="/services/taxi-aeroport-nice">aéroport Nice</a> ou <a href="/services/taxi-conventionne">taxi conventionné</a>.</p>
 </div>
 
 ## Les options principales pour se déplacer

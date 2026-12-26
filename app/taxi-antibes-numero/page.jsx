@@ -76,12 +76,12 @@ export default function TaxiAntibesNumeroPage() {
               de la Côte d&apos;Azur.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              Pour une vue d&apos;ensemble du service, voir l&apos;
+              Pour une vue d&apos;ensemble du service, voir le{" "}
               <Link
                 href="/"
                 className="font-semibold text-cyan-700 underline hover:text-amber-700"
               >
-                accueil
+                service de taxi à Antibes
               </Link>
               . Pour un transfert aéroport déjà planifié, préférez la{" "}
               <Link

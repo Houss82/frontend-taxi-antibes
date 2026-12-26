@@ -13,7 +13,7 @@ language: "fr"
 
 Le **Cap d'Antibes** est l'une des **péninsules les plus prestigieuses de la Côte d'Azur**, réputée pour ses villas de luxe, ses plages privées et son ambiance exclusive. Que vous résidiez au Cap d'Antibes ou que vous y séjourniez, vous avez besoin d'un **service de transport fiable et professionnel** pour vous rendre vers l'aéroport de Nice, Monaco, Cannes, Saint-Tropez ou d'autres destinations de la région.
 
-Avec **Taxi Antibes**, vous bénéficiez d'un **service de transport premium** depuis le Cap d'Antibes vers toutes les destinations de la Côte d'Azur. Nos chauffeurs locaux connaissent parfaitement les accès au Cap d'Antibes et vous proposent un service sur-mesure, ponctuel et confortable pour tous vos déplacements.
+Avec **[Taxi Antibes](/)**, vous bénéficiez d'un **service de transport premium** depuis le Cap d'Antibes vers toutes les destinations de la Côte d'Azur. Nos chauffeurs locaux connaissent parfaitement les accès au Cap d'Antibes et vous proposent un service sur-mesure, ponctuel et confortable pour tous vos déplacements.
 
 💡 **Découvrez notre [service de taxi premium depuis le Cap d'Antibes](/secteurs/cap-d-antibes) : transferts aéroport Nice, Monaco, Cannes, Saint-Tropez et destinations Côte d'Azur avec prise en charge directement à votre villa ou hôtel.**
 

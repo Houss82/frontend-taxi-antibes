@@ -18,7 +18,7 @@ keywords:
 ---
 
 <div class="info-box" style="border-left: 4px solid #0891b2;">
-  <strong>📌 Angle de cet article :</strong> trajet <strong>Antibes → Sophia Antipolis</strong> (durée, accès, tarifs, réservation). Pour le contexte économique des zones d'activité antiboises et la proximité avec la technopole, voir le <a href="/blog/zones-activite-entreprises-antibes-guide-2025">guide des zones d'activité à Antibes</a>. Pour réserver directement, consultez aussi la page <a href="/secteurs/sophia-antipolis"><strong>Taxi vers Sophia Antipolis</strong></a>.
+  <strong>📌 Angle de cet article :</strong> trajet <strong>Antibes → Sophia Antipolis</strong> (durée, accès, tarifs, réservation). Pour le contexte économique des zones d'activité antiboises et la proximité avec la technopole, voir le <a href="/blog/zones-activite-entreprises-antibes-guide-2025">guide des zones d'activité à Antibes</a>. Pour réserver directement, consultez aussi la page <a href="/secteurs/sophia-antipolis"><strong>Taxi vers Sophia Antipolis</strong></a>. Présentation générale du service : <a href="/">Taxi Antibes Riviera</a>.
 </div>
 
 ## Taxi Antibes → Sophia Antipolis : transfert vers la technopole

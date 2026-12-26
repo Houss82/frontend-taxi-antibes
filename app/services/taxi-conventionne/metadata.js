@@ -1,32 +1,36 @@
 export const metadata = {
-  title: "Taxi Conventionné CPAM Antibes - Transport Médical Agréé 7j/7",
+  title: "Taxi conventionné CPAM Antibes | Transport prescrit",
   description:
-    "Taxi conventionné CPAM à Antibes : transport médical agréé, prise en charge CPAM selon prescription, trajets vers hôpitaux de Nice, Cannes, Mougins. Service 24h/24 7j/7.",
+    "Réservez un taxi conventionné à Antibes : prescription médicale, documents à prévoir, établissements desservis et organisation du trajet aller-retour.",
   alternates: {
-    canonical: "/services/taxi-conventionne", // ✅ Relatif, metadataBase gère le domaine
+    canonical: "/services/taxi-conventionne",
   },
   openGraph: {
-    title: "Taxi Conventionné CPAM Antibes - Transport Médical Agréé 7j/7",
+    title: "Taxi conventionné CPAM Antibes | Transport prescrit",
     description:
-      "Transport médical conventionné CPAM à Antibes. Trajets vers hôpitaux Nice, Cannes, Mougins. Service 24/7.",
-    url: "https://www.taxi-antibes.fr/services/taxi-conventionne", // ✅ Version canonique avec www
-    type: "website",
+      "Transport médical conventionné depuis Antibes : réservation, prescription et établissements de santé de la région.",
+    url: "https://www.taxi-antibes.fr/services/taxi-conventionne",
+    siteName: "Taxi Antibes Riviera",
     locale: "fr_FR",
+    type: "website",
     images: [
       {
-        url: "https://www.taxi-antibes.fr/taxi-conventionne-nice-pasteur.jpeg", // ✅ Version canonique avec www
+        url: "https://www.taxi-antibes.fr/taxi-conventionne-cpam.jpeg",
         width: 1200,
         height: 630,
-        alt: "Taxi Conventionné CPAM Antibes",
+        alt: "Taxi conventionné CPAM à Antibes",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Taxi Conventionné CPAM Antibes - Transport Médical Agréé 7j/7",
+    title: "Taxi conventionné CPAM Antibes | Transport prescrit",
     description:
-      "Taxi conventionné CPAM à Antibes. Service 24/7, trajets vers hôpitaux de Nice, Cannes, Mougins.",
-    images: ["https://www.taxi-antibes.fr/taxi-conventionne-nice-pasteur.jpeg"], // ✅ Version canonique avec www
+      "Réservez un transport médical conventionné depuis Antibes, selon prescription.",
+    images: ["https://www.taxi-antibes.fr/taxi-conventionne-cpam.jpeg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
 };
-

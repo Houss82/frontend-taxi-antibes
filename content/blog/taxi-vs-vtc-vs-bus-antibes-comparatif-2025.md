@@ -13,7 +13,7 @@ language: "fr"
 
 À Antibes, le meilleur transport dépend rarement d'un seul critère. Le prix compte, mais l'horaire, les bagages, la destination, l'urgence ou un rendez-vous médical peuvent changer complètement le bon choix.
 
-Cet article a un rôle précis : vous aider à décider rapidement entre **taxi, VTC, bus ou train**. Pour un guide plus large sur la mobilité locale, consultez plutôt **[se déplacer à Antibes sans voiture](/blog/se-deplacer-antibes-sans-voiture-guide-2026)**. Pour réserver un taxi, les pages utiles sont **[services](/services)**, **[taxi aéroport Nice](/services/taxi-aeroport-nice)**, **[taxi conventionné](/services/taxi-conventionne)** et **[réservation](/reservation)**.
+Cet article a un rôle précis : vous aider à décider rapidement entre **taxi, VTC, bus ou train**. Pour un guide plus large sur la mobilité locale, consultez plutôt **[se déplacer à Antibes sans voiture](/blog/se-deplacer-antibes-sans-voiture-guide-2026)**. Pour réserver un taxi, les pages utiles sont l’**[accueil Taxi Antibes](/)**, **[services](/services)**, **[taxi aéroport Nice](/services/taxi-aeroport-nice)**, **[taxi conventionné](/services/taxi-conventionne)** et **[réservation](/reservation)**.
 
 <div class="info-box" style="border-left: 4px solid #0891b2;">
   <strong>À retenir :</strong> le bus et le train sont adaptés aux trajets économiques et prévisibles. Le VTC peut convenir pour une course simple. Le taxi devient plus pertinent dès qu'il y a une contrainte forte : bagages, vol, rendez-vous médical, départ tôt, retour tardif ou besoin de prise en charge directe.
