@@ -1,7 +1,7 @@
 ---
-title: "Antibes vers Hôpital Pasteur Nice : trajet VSL et taxi médical"
+title: "Antibes vers Hôpital Pasteur Nice : accès, durée et préparation du trajet"
 date: "2025-12-06"
-excerpt: "Guide pratique du trajet médical Antibes vers l'Hôpital Pasteur de Nice : accès, durée, services Pasteur, préparation du rendez-vous et lien vers le taxi conventionné CPAM."
+excerpt: "Guide pratique du trajet Antibes → Hôpital Pasteur de Nice : accès, durée, bâtiments, préparation du rendez-vous. La réservation se fait sur la page service Pasteur."
 image: "/taxi-conventionne-nice-pasteur.jpeg"
 imagePosition: "center 65%"
 category: "Santé, Mobilité & Bien-être"
@@ -12,8 +12,6 @@ language: "fr"
 <div class="info-box" style="border-left: 4px solid #0891b2;">
   <strong>📌 Angle de cet article :</strong> trajet spécifique <strong>Antibes → Hôpital Pasteur de Nice</strong>. Pour réserver la prise en charge, utilisez la page <a href="/services/taxi-conventionne-pasteur-nice"><strong>taxi Antibes → Pasteur</strong></a>. Pour le cadre général CPAM, consultez <a href="/services/taxi-conventionne"><strong>Taxi conventionné CPAM Antibes</strong></a>. Pour une vue globale des établissements niçois, consultez aussi le <a href="/blog/hopitaux-centres-medicaux-nice-guide-complet">guide des hôpitaux et centres médicaux de Nice</a>.
 </div>
-
-## Antibes vers Hôpital Pasteur Nice : trajet VSL et taxi médical
 
 L'Hôpital Pasteur de Nice fait partie des établissements de référence du CHU de Nice. Pour les patients d'Antibes, ce trajet revient souvent dans les parcours de soins : consultation spécialisée, suivi hospitalier, examen, contrôle après intervention ou rendez-vous régulier.
 

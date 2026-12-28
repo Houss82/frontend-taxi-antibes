@@ -53,14 +53,47 @@ Cet article ne répète donc pas ces pages. Il sert uniquement à répondre à u
 
 À Antibes, le meilleur choix dépend surtout de votre destination, de l’horaire et de vos contraintes.
 
-| Situation | Option souvent adaptée | Page utile |
-|---|---|---|
-| Visiter le centre, le marché, le Vieil Antibes | Marche à pied | [Que faire à Antibes](/blog/que-faire-antibes-guide-complet-2026) |
-| Rejoindre Cannes, Nice ou Monaco sans bagages | Train SNCF | [Se déplacer sans voiture](/blog/se-deplacer-antibes-sans-voiture-guide-2026) |
-| Départ ou arrivée à l’aéroport de Nice | Taxi / transfert réservé | [Service Aéroport Nice](/services/taxi-aeroport-nice) |
-| Rendez-vous médical avec prescription | Taxi conventionné CPAM | [Taxi conventionné CPAM](/services/taxi-conventionne) |
-| Course locale tard le soir, bagages, restaurant | Taxi | [Réservation](/reservation) |
-| Comparer taxi, VTC, bus et train | Guide comparatif | [Taxi vs VTC vs bus](/blog/taxi-vs-vtc-vs-bus-antibes-comparatif-2025) |
+<table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
+ <thead>
+ <tr style="background-color: #f3f4f6;">
+ <th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb; font-weight: 600;">Situation</th>
+ <th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb; font-weight: 600;">Option souvent adaptée</th>
+ <th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb; font-weight: 600;">Page utile</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Visiter le centre, le marché, le Vieil Antibes</strong></td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;">Marche à pied</td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><a href="/blog/que-faire-antibes-guide-complet-2026">Que faire à Antibes</a></td>
+ </tr>
+ <tr style="background-color: #f9fafb;">
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Rejoindre Cannes, Nice ou Monaco sans bagages</strong></td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;">Train SNCF</td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><a href="/blog/se-deplacer-antibes-sans-voiture-guide-2026">Se déplacer sans voiture</a></td>
+ </tr>
+ <tr>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Départ ou arrivée à l’aéroport de Nice</strong></td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;">Taxi / transfert réservé</td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><a href="/services/taxi-aeroport-nice">Service Aéroport Nice</a></td>
+ </tr>
+ <tr style="background-color: #f9fafb;">
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Rendez-vous médical avec prescription</strong></td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;">Taxi conventionné CPAM</td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><a href="/services/taxi-conventionne">Taxi conventionné CPAM</a></td>
+ </tr>
+ <tr>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Course locale tard le soir, bagages, restaurant</strong></td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;">Taxi</td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><a href="/reservation">Réservation</a></td>
+ </tr>
+ <tr style="background-color: #f9fafb;">
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Comparer taxi, VTC, bus et train</strong></td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;">Guide comparatif</td>
+ <td style="padding: 12px; border: 1px solid #e5e7eb;"><a href="/blog/taxi-vs-vtc-vs-bus-antibes-comparatif-2025">Taxi vs VTC vs bus</a></td>
+ </tr>
+ </tbody>
+</table>
 
 ## Taxi ou VTC : différence utile à connaître {#taxi-vtc}
 
@@ -82,7 +115,7 @@ Pour éviter de multiplier les pages qui disent la même chose, voici la bonne p
     <li><strong>Transport médical :</strong> <a href="/services/taxi-conventionne">Taxi conventionné CPAM</a></li>
     <li><strong>Port Vauban vers aéroport :</strong> <a href="/services/taxi-port-vauban-aeroport-nice">Port Vauban ⇄ Aéroport Nice</a></li>
     <li><strong>Appeler directement :</strong> <a href="/taxi-antibes-numero">Numéro officiel Taxi Antibes</a></li>
-    <li><strong>Comparer les prix :</strong> <a href="/tarifs">comparer les prix</a></li>
+    <li><strong>Comparer les prix :</strong> <a href="/tarifs">grille des tarifs et prix des courses à Antibes</a></li>
     <li><strong>Réserver :</strong> <a href="/reservation">Formulaire de réservation</a></li>
   </ul>
 </div>

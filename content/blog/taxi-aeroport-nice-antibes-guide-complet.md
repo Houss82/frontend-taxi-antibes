@@ -14,21 +14,19 @@ language: "fr"
 </div>
 
 <div class="highlight-box" style="margin: 1.25rem 0;">
-  <strong>Réserver un transfert</strong> — <a href="/services/taxi-aeroport-nice">Réserver un taxi aéroport depuis Antibes</a> (page officielle). Pour le service global sur Antibes : <a href="/">accueil Taxi Antibes Riviera</a>.
+  <strong>Réserver un transfert</strong> — <a href="/services/taxi-aeroport-nice">Taxi Antibes – Aéroport Nice (page officielle)</a>.
 </div>
 
 ## ✈️ Aéroport Nice et Antibes : comprendre le trajet
 
 L'**aéroport Nice Côte d'Azur** est la porte d'entrée principale de la Côte d'Azur. Chaque année, plus de **14 millions de passagers** transitent par ses deux terminaux. **Depuis Antibes** (environ **20 km**), la durée est en général de **20 à 25 minutes** selon le trafic et le point de départ — à anticiper aux heures de pointe et en saison.
 
-Ce guide résume **terminaux**, **temps de parcours** et **bonnes pratiques**. Les détails sur **flotte**, **suivi de vol** et **réservation** sont sur la <a href="/services/taxi-aeroport-nice">page transfert aéroport</a> ; la vue d’ensemble du site : <a href="/">accueil</a>.
+Ce guide résume **terminaux**, **temps de parcours** et **bonnes pratiques**. Flotte, suivi de vol et réservation : <a href="/services/taxi-aeroport-nice">page transfert aéroport</a>.
 
 <div class="kpi-strip">
-  <span class="badge success">⏱ 20–25 minutes</span>
-  <span class="badge info">✈️ Suivi de vol</span>
-  <span class="badge success">🚗 Mercedes Premium</span>
-  <span class="badge info">💰 Tarif fixe garanti</span>
-  <span class="badge success">📅 Disponible 24/7</span>
+  <span class="badge info">⏱ 20–25 minutes (indicatif)</span>
+  <span class="badge info">✈️ Terminaux T1 / T2</span>
+  <span class="badge info">📍 Environ 20 km</span>
 </div>
 
 ---
@@ -38,7 +36,7 @@ Ce guide résume **terminaux**, **temps de parcours** et **bonnes pratiques**. L
 <div class="section-box">
 - **Durée moyenne** : **20 à 25 minutes** selon le trafic et la zone de prise en charge à Antibes
 - **Distance** : **20 kilomètres** en moyenne (varie selon votre point de départ)
-- **Tarif moyen** : **70-80€** selon le véhicule et le nombre de passagers
+- **Montant** : annoncé à la réservation — voir la <a href="/tarifs">grille des tarifs</a> et la <a href="/services/taxi-aeroport-nice">page transfert aéroport</a>
 - **Pic de trafic** : 7h–9h et 17h–19h (ajoute 10–15 minutes)
 </div>
 
@@ -88,7 +86,7 @@ Le Terminal 2, plus récent, gère les **vols long-courriers et certaines compag
 
 ---
 
-## 🚗 3. Notre flotte premium pour vos transferts aéroport
+## 3. Passagers, bagages et type de véhicule : ce qu'il faut anticiper
 
 <div class="content-box">
 - **Mercedes Classe E** : Confort supérieur, silence de roulement, idéal pour 1–3 passagers avec 2–3 valises
@@ -110,32 +108,23 @@ Tous nos véhicules sont équipés de :
 
 ---
 
-## 📞 4. Comment réserver votre taxi aéroport Nice ?
+## 4. Infos à communiquer pour un transfert aéroport
 
-La réservation se fait en **quelques minutes** selon vos préférences :
+La réservation se fait sur la <a href="/services/taxi-aeroport-nice">page Taxi Antibes – Aéroport Nice</a> (formulaire ou téléphone). Préparez :
 
-### Option 1 : Réservation en ligne
+- **Type de trajet** : aller simple ou aller-retour
+- **Date et heure** de départ ou d'arrivée
+- **Numéro de vol** (utile pour adapter l'heure d'arrivée)
+- **Terminal** (T1 ou T2) s'il figure sur le billet
+- **Nombre de passagers et bagages**
 
-1. Remplissez notre <a href="/reservation">formulaire de réservation</a> en précisant :
-   - **Type de trajet** : Aller simple ou aller-retour
-   - **Date et heure** de départ ou d'arrivée
-   - **Numéro de vol** (pour le suivi en temps réel)
-   - **Terminal** (T1 ou T2)
-   - **Nombre de passagers et bagages**
-2. Recevez une **confirmation immédiate** par email avec les détails de votre réservation
-3. Un SMS de rappel vous est envoyé **24h avant** votre transfert
-
-### Option 2 : Réservation par téléphone
-
-**Appelez le [07 49 77 76 21](tel:+33749777621)** pour une réservation immédiate.
-Appelez-nous directement au **[07 49 77 76 21](tel:+33749777621)** (disponible 24h/24). Notre équipe vous confirme immédiatement votre réservation et vous communique les coordonnées de votre chauffeur.
-👉 **Conseil** : Réservez **48h à l'avance** en haute saison (juin–septembre) pour garantir la disponibilité de votre véhicule préféré.
+En haute saison (juin–septembre), anticiper le transfert **48h à l'avance** limite le risque de créneau saturé. Téléphone : **[07 49 77 76 21](tel:+33749777621)**.
 
 ---
 
-## ✈️ 5. Suivi de vol en temps réel : notre service exclusif
+## 5. Suivi de vol : à quoi ça sert concrètement
 
-Notre système de **suivi de vol en temps réel** vous garantit une ponctualité optimale :
+Lorsque le **numéro de vol** est communiqué, l'heure de prise en charge à l'arrivée peut être adaptée :
 
 - **Surveillance automatique** : Nous suivons votre vol dès la réservation
 - **Ajustement automatique** : En cas de retard ou d'avance, nous adaptons notre heure d'arrivée
@@ -178,16 +167,6 @@ Selon les données officielles de l'<a href="https://www.nice.aeroport.fr" targe
 - **Vols quotidiens** : Environ **400 départs/arrivées** par jour
 - **Pic estival** : Juillet–août avec jusqu'à **500 vols/jour**
 
-### Nos performances 2025
-
-- **Temps de trajet moyen** : **22 minutes** entre Antibes et l'aéroport
-- **Taux de ponctualité** : **98%** (arrivée à l'heure convenue)
-- **Satisfaction client** : **4,9/5** sur les 6 derniers mois
-- **Taux de disponibilité** : **99,2%** (service 24/7 garanti)
-- **Transferts effectués** : Plus de **1 500 transferts** aéroport depuis janvier 2025
-
-Ces données sont issues de nos statistiques internes et mises à jour mensuellement.
-
 ---
 
 ## 🌟 Tableau récapitulatif des informations pratiques
@@ -199,7 +178,7 @@ Ces données sont issues de nos statistiques internes et mises à jour mensuelle
         <th style="padding: 12px 8px; text-align: left; border: 1px solid #e5e7eb; font-size: 0.875rem;">Type de transfert</th>
         <th style="padding: 12px 8px; text-align: left; border: 1px solid #e5e7eb; font-size: 0.875rem;">Distance</th>
         <th style="padding: 12px 8px; text-align: left; border: 1px solid #e5e7eb; font-size: 0.875rem;">Temps moyen</th>
-        <th style="padding: 12px 8px; text-align: left; border: 1px solid #e5e7eb; font-size: 0.875rem;">Tarif indicatif</th>
+        <th style="padding: 12px 8px; text-align: left; border: 1px solid #e5e7eb; font-size: 0.875rem;">Montant</th>
       </tr>
     </thead>
     <tbody>
@@ -207,25 +186,25 @@ Ces données sont issues de nos statistiques internes et mises à jour mensuelle
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;"><strong>Antibes → Aéroport</strong></td>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">18 km</td>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">22 min</td>
-        <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">45-60€</td>
+        <td style="padding: 12px 8px; border: 1px solid #e5e7eb;"><a href="/tarifs">Grille des tarifs</a></td>
       </tr>
       <tr>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;"><strong>Aéroport → Antibes</strong></td>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">18 km</td>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">22 min</td>
-        <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">45-60€</td>
+        <td style="padding: 12px 8px; border: 1px solid #e5e7eb;"><a href="/tarifs">Grille des tarifs</a></td>
       </tr>
       <tr>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;"><strong>Aller-retour</strong></td>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">36 km</td>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">45 min</td>
-        <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">80-100€</td>
+        <td style="padding: 12px 8px; border: 1px solid #e5e7eb;"><a href="/tarifs">Grille des tarifs</a></td>
       </tr>
       <tr>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;"><strong>Avec attente</strong></td>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">18 km</td>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">22 min + attente</td>
-        <td style="padding: 12px 8px; border: 1px solid #e5e7eb;">60-80€</td>
+        <td style="padding: 12px 8px; border: 1px solid #e5e7eb;"><a href="/tarifs">Grille des tarifs</a></td>
       </tr>
       <tr>
         <td style="padding: 12px 8px; border: 1px solid #e5e7eb;"><strong>Transfert combiné</strong></td>
@@ -239,43 +218,15 @@ Ces données sont issues de nos statistiques internes et mises à jour mensuelle
 
 ---
 
-## 💬 8. Témoignages clients vérifiés
+## 8. Avis et réservation : où les trouver
 
-<div class="content-box">
-
-**Charlotte D.** ⭐⭐⭐⭐⭐  
-"Conducteur pro et attentionné avec ses clients, je recommande vivement ! (Merci pour le pain au chocolat !)"
-
-**Sandrine M.** ⭐⭐⭐⭐⭐  
-"Taxi antibes. Parfait, à l'heure, avec transport d'animaux et le tout avec amabilité et sourire. Merci !"
-
-**Jacqueline L.** ⭐⭐⭐⭐⭐  
-"Depuis de nombreux mois je fais très régulièrement appel à Taxi Antibes qui est en fait un regroupement de taxis. Maintenant je connais pratiquement tous les chauffeurs. Ils sont tous extrêmement gentils, polis, bienveillants et ont tous des voitures très propres. Ce que j'apprécie également est leur grande ponctualité. Je recommande sans hésiter Taxi Antibes à ceux qui cherchent un taxi sur lequel on peut toujours compter."
-
-**Loic D.** ⭐⭐⭐⭐⭐  
-"Magnifique van taxi antibois je viens d'être transporté chauffeur très agréable et ponctuel. Véhicule très propre pour mon trajet d'Antibes à l'aéroport."
-
-</div>
-
-👉 Tous ces avis sont **vérifiables** sur notre <a href="https://maps.app.goo.gl/gAA4M31jtVcsY3Km9" target="_blank" rel="noopener noreferrer">fiche Google</a>. Nous remercions nos clients pour leur confiance et leurs retours positifs !
+Les avis publics sont sur la <a href="https://maps.app.goo.gl/gAA4M31jtVcsY3Km9" target="_blank" rel="noopener noreferrer">fiche Google</a>. Pour réserver un transfert, la page commerciale est <a href="/services/taxi-aeroport-nice">Taxi Antibes – Aéroport Nice</a>.
 
 ---
 
-## 🎯 9. Pourquoi choisir Taxi Antibes pour vos transferts aéroport ?
+## 9. Zones de prise en charge à Antibes
 
-### ✅ Avantages exclusifs
-
-- **Base locale Antibes** : Chauffeurs résidant à Antibes, connaissance parfaite des trajets et du trafic local
-- **Expérience aéroport** : Plus de **10 ans d'expérience** sur la route Antibes–Aéroport Nice
-- **Suivi de vol gratuit** : Service inclus dans tous nos transferts aéroport
-- **Tarifs transparents** : Aucun supplément caché, tarifs fixes garantis dès la réservation
-- **Disponibilité 24/7** : Service continu, même pour les vols très tôt le matin ou très tard le soir
-- **Flotte entretenue** : Véhicules Mercedes récents (moins de 3 ans en moyenne)
-- **Chauffeurs certifiés** : Formation continue, courtoisie et professionnalisme garantis
-
-### 📍 Zones de prise en charge à Antibes
-
-Nous desservons **toutes les zones d'Antibes** :
+Le temps de trajet vers l'aéroport change selon le quartier de départ. Points fréquents :
 
 - Centre-ville d'Antibes
 - Juan-les-Pins
@@ -288,17 +239,17 @@ Nous desservons **toutes les zones d'Antibes** :
 
 ---
 
-## 🌍 10. Destinations populaires depuis l'aéroport Nice
+## 10. Autres destinations depuis l'aéroport Nice (durées indicatives)
 
-Depuis l'aéroport Nice Côte d'Azur, nous proposons également des transferts vers :
+Depuis l'aéroport Nice Côte d'Azur, les durées varient surtout avec le trafic :
 
-- **Cannes** : 35–40 minutes, à partir de 90€
-- **Monaco** : 30–35 minutes, à partir de 100€
-- **Saint-Tropez** : 1h15–1h30, à partir de 280€
-- **Grasse** : 40–45 minutes, à partir de 80€
-- **Menton** : 45–50 minutes, à partir de 120€
+- **Cannes** : 35–40 minutes
+- **Monaco** : 30–35 minutes
+- **Saint-Tropez** : 1h15–1h30
+- **Grasse** : 40–45 minutes
+- **Menton** : 45–50 minutes
 
-👉 Consultez notre <a href="/services/taxi-aeroport-nice">page dédiée aux transferts aéroport</a> pour plus d'informations et nos tarifs complets.
+Montants et réservation : <a href="/services/taxi-aeroport-nice">page transfert aéroport</a> et <a href="/tarifs">grille des tarifs</a>.
 
 ---
 
@@ -314,13 +265,12 @@ Ces sujets sont également traités dans nos guides : retrouvez nos conseils sur
 
 ---
 
-## 🔗 Liens internes utiles
+## Liens internes utiles
 
-👉 <a href="/">Accueil Taxi Antibes</a>  
-👉 <a href="/services/taxi-aeroport-nice">Service Taxi Aéroport Nice</a>  
-👉 <a href="/reservation">Réserver un transfert</a>  
-👉 <a href="/tarifs">Consulter nos tarifs</a>  
-👉 <a href="/blog">Tous nos articles</a>
+👉 <a href="/services/taxi-aeroport-nice">Taxi Antibes – Aéroport Nice (réservation)</a>  
+👉 <a href="/tarifs">Grille des tarifs et prix des courses à Antibes</a>  
+👉 <a href="/reservation">Formulaire de réservation</a>  
+👉 <a href="/blog/taxi-aeroport-nice-antibes-avec-enfants">Aéroport Nice avec enfants</a>
 
 ---
 
@@ -333,7 +283,7 @@ Ces sujets sont également traités dans nos guides : retrouvez nos conseils sur
       <span class="text-cyan-500 transition-transform group-open:rotate-180">⌄</span>
     </summary>
     <div class="px-5 pb-5 text-gray-600 leading-relaxed bg-gray-50 border-t border-gray-100">
-      Vous pouvez réserver de plusieurs façons : par téléphone au <strong>07 49 77 76 21</strong> (disponible 24h/24), via notre <a href="/reservation">formulaire en ligne</a>, ou par email. Précisez votre numéro de vol, votre terminal (T1 ou T2), votre heure d'arrivée ou de départ, et le nombre de passagers avec bagages. Nous vous confirmons rapidement votre réservation avec les coordonnées de votre chauffeur.
+      La page de réservation est <a href="/services/taxi-aeroport-nice">Taxi Antibes – Aéroport Nice</a>. Vous pouvez aussi appeler le <strong>07 49 77 76 21</strong> (24h/24) ou utiliser le <a href="/reservation">formulaire</a>. Indiquez numéro de vol, terminal (T1 ou T2), horaire et nombre de passagers avec bagages.
     </div>
   </details>
 
@@ -410,13 +360,9 @@ Ces sujets sont également traités dans nos guides : retrouvez nos conseils sur
 
 ---
 
-## 📝 Conclusion
+## Conclusion
 
-Le transfert entre **Antibes et l'aéroport Nice Côte d'Azur** ne doit pas être une source de stress. Avec notre service de taxi premium, vous bénéficiez d'un transport **confortable, ponctuel et professionnel**, adapté à vos besoins et à votre budget.
-
-Notre **expérience locale**, notre **flotte Mercedes récente**, notre **suivi de vol en temps réel** et notre **disponibilité 24h/24 et 7j/7** font de nous le partenaire idéal pour tous vos déplacements aéroport.
-
-👉 <a href="/reservation">Réservez dès maintenant</a> votre transfert aéroport Nice depuis Antibes et voyagez l'esprit tranquille.
+Ce guide aide à **préparer** le trajet Antibes ⇄ aéroport Nice (terminaux, durées, bagages, numéro de vol). Pour réserver, utilisez la page <a href="/services/taxi-aeroport-nice">Taxi Antibes – Aéroport Nice</a>.
 
 ---
 
