@@ -43,17 +43,22 @@ const outfit = Outfit({
 // ✅ Force le rendu statique (SSG) pour de meilleures performances SEO
 export const dynamic = "force-static";
 
-// ✅ Metadata spécifique à la homepage (écrase le template du layout)
-// Note: metadataBase est déjà défini dans layout.jsx → Next.js génère automatiquement l'URL absolue
+// Title en `absolute` : le layout applique `%s | Taxi Antibes Riviera` aux pages enfants.
+// Sans absolute, le title demandé serait suffixé et répéterait la marque.
 export const metadata = {
-  title: "Taxi Antibes 24h/24 – Réservation, Aéroport Nice, CPAM | Taxi Antibes Riviera",
+  title: {
+    absolute: "Taxi Antibes – Appel et réservation 24h/24",
+  },
   description:
-    "Taxi à Antibes 24h/24 : réservation immédiate, courses locales, transferts Aéroport Nice et taxi conventionné CPAM. Paiement CB. Devis rapide.",
+    "Réservez votre taxi à Antibes 24h/24. Courses locales, gare SNCF, Juan-les-Pins et transferts aéroport Nice. Appelez le 07 49 77 76 21.",
   alternates: {
     canonical: "/", // ✅ Relatif : Next.js utilise metadataBase du layout pour générer https://www.taxi-antibes.fr/
   },
   openGraph: {
-    url: "https://www.taxi-antibes.fr/", // ✅ URL absolue pour OpenGraph (cohérence)
+    title: "Taxi Antibes – Appel et réservation 24h/24",
+    description:
+      "Réservez votre taxi à Antibes 24h/24. Courses locales, gare SNCF, Juan-les-Pins et transferts aéroport Nice. Appelez le 07 49 77 76 21.",
+    url: "https://www.taxi-antibes.fr/",
   },
 };
 
@@ -127,7 +132,6 @@ export default function Home() {
             >
               Taxi Antibes
             </span>
-            <span className="sr-only"> Riviera</span>
           </h1>
           <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl text-white/80 mb-1 sm:mb-2 font-light px-2">
             Taxi Antibes Riviera
@@ -179,11 +183,7 @@ export default function Home() {
               >
                 Réservation 24h/24
               </Link>{" "}
-              • ✓ Chauffeurs pros • ✓{" "}
-              <Link href="/tarifs" className="hover:text-amber-300 underline">
-                Tarifs transparents
-              </Link>{" "}
-              • ✓{" "}
+              • ✓ Chauffeurs pros • ✓ Tarifs transparents • ✓{" "}
               <Link
                 href="/contact"
                 className="hover:text-amber-300 underline"
@@ -198,13 +198,13 @@ export default function Home() {
               href="/reservation"
               className="inline-flex items-center justify-center whitespace-nowrap rounded-xl text-sm sm:text-base md:text-lg font-medium bg-gradient-to-r from-amber-400 via-gold-500 to-orange-400 hover:from-amber-500 hover:via-gold-600 hover:to-orange-500 shadow-lg text-white px-5 sm:px-6 md:px-8 py-3 sm:py-4 md:py-6 transition-all duration-300 w-full sm:w-auto"
             >
-              Réserver maintenant
+              Réserver un taxi
             </a>
             <a
-              href="/tarifs"
+              href="tel:+33749777621"
               className="inline-flex items-center justify-center whitespace-nowrap rounded-lg text-sm sm:text-base md:text-lg font-medium border-2 border-cyan-400 text-white hover:bg-cyan-400/10 px-5 sm:px-6 md:px-8 py-3 sm:py-4 md:py-6 bg-transparent transition-all duration-300 w-full sm:w-auto"
             >
-              Consulter les tarifs
+              Appeler le 07 49 77 76 21
             </a>
           </div>
         </div>
@@ -319,6 +319,38 @@ export default function Home() {
                   </span>
                 </Link>{" "}
                 pour les transports médicaux vers les hôpitaux de Nice, Cannes et Mougins.
+              </p>
+            </div>
+
+            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 md:p-10 shadow-lg border border-gray-100">
+              <p className="text-gray-800 mb-0 leading-relaxed text-lg">
+                Pour connaître le prix d&apos;une course, le montant dépend de
+                la destination, de l&apos;horaire (jour ou nuit) et des
+                suppléments éventuels, par exemple les bagages ou l&apos;attente.
+                Certains trajets peuvent être proposés en prix fixe, avec le
+                montant annoncé à l&apos;avance lorsque le trajet le permet. Un
+                devis gratuit s&apos;obtient par téléphone au{" "}
+                <a
+                  href="tel:+33749777621"
+                  className="font-bold text-cyan-600 hover:text-amber-600 underline"
+                >
+                  07 49 77 76 21
+                </a>{" "}
+                ou via la{" "}
+                <Link
+                  href="/reservation"
+                  className="font-bold text-cyan-600 hover:text-amber-600 underline"
+                >
+                  réservation en ligne
+                </Link>
+                . Le détail des conditions et de la grille figure sur la page{" "}
+                <Link
+                  href="/tarifs"
+                  className="font-bold text-cyan-600 hover:text-amber-600 underline"
+                >
+                  tarifs des courses à Antibes
+                </Link>
+                .
               </p>
             </div>
 

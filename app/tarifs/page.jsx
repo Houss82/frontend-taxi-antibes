@@ -18,8 +18,6 @@ export const metadata = {
   title: "Tarifs et prix des courses à Antibes : devis 2026",
   description:
     "Grille des tarifs à Antibes : prix des courses, estimations, prix fixes, suppléments et transferts aéroport Nice. Devis gratuit, montant annoncé à l'avance.",
-  keywords:
-    "prix taxi antibes, tarif taxi antibes, tarifs courses antibes",
   alternates: {
     canonical: "/tarifs",
   },
